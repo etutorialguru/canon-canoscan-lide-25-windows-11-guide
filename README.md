@@ -1,3 +1,5 @@
+> **Prefer a step-by-step multi-page manual?** Browse the **[Canon LiDE 25 Setup Wiki](https://github.com)** for a tabbed walkthrough.
+
 # Canon CanoScan LiDE 25 on Windows 11 (64-Bit) — Complete Setup & NAPS2 Guide
 
 [![Windows 11](https://img.shields.io/badge/OS-Windows%2011%20(x64)-0078D6?logo=windows11&logoColor=white)](#)
