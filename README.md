@@ -11,6 +11,9 @@ A tested, step-by-step guide to getting the legacy **Canon CanoScan LiDE 25** (a
 > **Why this guide exists:** Canon retired official driver updates for the LiDE 25 after Windows 7, and Windows 11's built-in *Windows Fax and Scan* app fails with `"No scanners were detected"` because it ignores legacy TWAIN drivers. This guide solves both issues without paid third-party software.
 
 ---
+![Canon CanoScan LiDE 25 working on Windows 11 25H2 with NAPS2 and Device Manager](canoscan-lide-25-windows-11-naps2-working.png)
+
+---
 
 ## Table of Contents
 1. [Official Download Links](#1-official-download-links)
