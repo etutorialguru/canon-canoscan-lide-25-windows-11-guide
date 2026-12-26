@@ -141,3 +141,9 @@ You can shrink oversized existing PDFs directly in NAPS2 without rescanning:
 ---
 
 *If this guide helped revive your scanner on Windows 11, consider giving the repository a ⭐ so others can find it more easily!*
+
+---
+
+### 🔧 More Windows 11 Guides & Hardware Audits
+Looking for more practical Windows 11 fixes, USB speed audits, and hardware diagnostics? Check out my **[Windows 11 Guides & Hacks Repository](https://github.com/etutorialguru/windows-11-guides)**.
+
